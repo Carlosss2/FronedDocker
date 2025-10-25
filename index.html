@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GamerS</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="app">
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+      <div class="brand">
+        <div class="logo">
+          <!-- Imagen del logo: placeholder -->
+          <img src="src/assets/logo.jpg" alt="Logo Gamer" style="width:38px;height:38px;border-radius:8px;">
+        </div>
+        <span class="brand-name">GameHub</span>
+      </div>
+
+      <div class="menu">
+        <button class="menu-btn active"><i class="fas fa-home"></i></button>
+        <button class="menu-btn"><i class="fas fa-gamepad"></i></button>
+        <button class="menu-btn"><i class="fas fa-users"></i></button>
+        <button class="menu-btn"><i class="fas fa-chart-line"></i></button>
+        <button class="menu-btn"><i class="fas fa-cog"></i></button>
+      </div>
+
+      <div class="sidebar-bottom">
+        <button class="add-btn"><i class="fas fa-plus"></i></button>
+        <div class="clock" id="clock">22:45</div>
+      </div>
+    </div>
+
+    <!-- MAIN AREA -->
+    <div class="main">
+      <div class="topbar">
+        <div class="greeting">
+          <div class="hi">Bienvenido de nuevo, <strong id="userName">PlayerOne</strong></div>
+          <div class="subtitle">Listo para tu próxima partida</div>
+        </div>
+
+        <div class="top-actions">
+          <div class="search">
+            <input type="text" placeholder="Buscar juego..." id="search">
+            <button><i class="fas fa-search"></i></button>
+          </div>
+          <div class="profile">
+            <img src="src/assets/userLogo.png" alt="Perfil">
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <!-- LEFT COLUMN -->
+        <div class="left-col">
+          <!-- FEATURED GAME -->
+          <div class="featured">
+            <div class="featured-left">
+              <div class="tag"><i class="fas fa-star"></i> Popular</div>
+              <h2>Valorant</h2>
+              <p>Juego de disparos táctico en equipo, desarrollado por Riot Games.</p>
+              <div class="featured-actions">
+                <button id="playFeatured"><i class="fas fa-play"></i> Jugar</button>
+                <button id="favFeatured"><i class="fas fa-heart"></i></button>
+              </div>
+            </div>
+            <div class="featured-art">
+              <img src="src/assets/valorant.webp" alt="Juego destacado">
+            </div>
+          </div>
+
+          <!-- GAMES PANEL -->
+          <div class="panel">
+            <div class="panel-header">
+              <h3><i class="fas fa-gamepad"></i> Mis Juegos</h3>
+              <button class="add-btn"><i class="fas fa-plus"></i></button>
+            </div>
+            <div class="games-grid" id="gamesGrid">
+              <!-- Las tarjetas se renderizarán con JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="right-col">
+          <div class="stats-card">
+            <h4><i class="fas fa-clock"></i> Tiempo Jugado</h4>
+            <div class="big-number" id="totalHours">0h</div>
+            <div class="mini-stats">
+              <span><i class="fas fa-bolt"></i> 0h</span>
+              <span><i class="fas fa-fire"></i> 0h</span>
+              <span><i class="fas fa-trophy"></i> 0h</span>
+            </div>
+          </div>
+
+          <div class="friends">
+            <h4><i class="fas fa-user-friends"></i> Amigos</h4>
+            <div class="avatars" id="friendsList">
+              <!-- Renderizado por JS -->
+            </div>
+          </div>
+
+          <div class="recent-actions">
+            <button><i class="fas fa-save"></i> Guardar</button>
+            <button><i class="fas fa-sync"></i> Actualizar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT FLOATING BAR -->
+    <div class="rightbar">
+      <div class="r-icons">
+        <img src="https://picsum.photos/50/50?random=3" alt="Acceso rápido 1">
+        <img src="https://picsum.photos/50/50?random=4" alt="Acceso rápido 2">
+        <img src="https://picsum.photos/50/50?random=5" alt="Acceso rápido 3">
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="src/controllers/script.js"></script>
+</body>
+</html>
